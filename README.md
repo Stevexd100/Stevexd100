@@ -2,7 +2,7 @@ Hello my name is Steve Lopez Deolarte
 
 # I’m currently working on estudyng in UPAPEP 
 
-# 🌱 I’m currently learning POO 
+# 🌱 I’m currently learning OOP
 
 # 🤔 I’m looking for help with programation 
 
